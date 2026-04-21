@@ -6,9 +6,7 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic quis
-          dolores numquam iusto Ratione earum ducimus autem id iure pariatur
-          dolorum quae maiores.
+          I am currently pursuing a B.Tech in CSE Data Science at Jain University Bangalore. As a perfect problem solver who finds solutions in the most creative ways, I love staying up to date with technology. I am a skilled AI prompter and have expertise in building AI automations as well as full stack websites and apps.
         </p>
       </div>
     </div>

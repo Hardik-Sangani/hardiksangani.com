@@ -87,24 +87,25 @@ const WhatIDo = () => {
             <div className="what-corner"></div>
 
             <div className="what-content-in">
-              <h3>DEVELOP</h3>
+              <h3>DATA SCIENCE</h3>
               <h4>Description</h4>
               <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas
-                quia aliquid laboriosam ducimus sit molestiae.
+                I build strong DS foundations through data cleaning, exploratory analysis, statistics, and baseline machine learning projects.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">JavaScript</div>
-                <div className="what-tags">TypeScript</div>
-                <div className="what-tags">Three.js</div>
-                <div className="what-tags">React</div>
-                <div className="what-tags">Css</div>
-                <div className="what-tags">Node.js</div>
-                <div className="what-tags">Next.js</div>
-                <div className="what-tags">Express.js</div>
-                <div className="what-tags">PHP</div>
-                <div className="what-tags">MySql</div>
+                <div className="what-tags">Python</div>
+                <div className="what-tags">Pandas</div>
+                <div className="what-tags">NumPy</div>
+                <div className="what-tags">Matplotlib</div>
+                <div className="what-tags">Seaborn</div>
+                <div className="what-tags">SQL</div>
+                <div className="what-tags">Statistics</div>
+                <div className="what-tags">Scikit-learn</div>
+                <div className="what-tags">EDA</div>
+                <div className="what-tags">Feature Engineering</div>
+                <div className="what-tags">Power BI</div>
+                <div className="what-tags">Excel</div>
               </div>
               <div className="what-arrow"></div>
             </div>
@@ -128,22 +129,23 @@ const WhatIDo = () => {
             </div>
             <div className="what-corner"></div>
             <div className="what-content-in">
-              <h3>DESIGN</h3>
+              <h3>AI & FULL STACK</h3>
               <h4>Description</h4>
               <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas
-                quia aliquid laboriosam ducimus sit molestiae
+                I create end-to-end student projects that combine ML APIs, clean backend services, and responsive frontend experiences.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">Blender</div>
-                <div className="what-tags">Zbrush</div>
-                <div className="what-tags">UI Design</div>
-                <div className="what-tags">Motion</div>
-                <div className="what-tags">Rigging</div>
-                <div className="what-tags">3D Animation</div>
-                <div className="what-tags">Character Design</div>
-                <div className="what-tags">Modelling</div>
+                <div className="what-tags">React</div>
+                <div className="what-tags">Node.js</div>
+                <div className="what-tags">FastAPI</div>
+                <div className="what-tags">Prompt Engineering</div>
+                <div className="what-tags">AI Automations</div>
+                <div className="what-tags">Next.js</div>
+                <div className="what-tags">Express.js</div>
+                <div className="what-tags">LLM APIs</div>
+                <div className="what-tags">Git & GitHub</div>
+                <div className="what-tags">Docker Basics</div>
               </div>
               <div className="what-arrow"></div>
             </div>

@@ -1,0 +1,28 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" fill="#101018"/>
+  <rect x="40" y="36" width="1200" height="648" rx="22" fill="#1A1A2B" stroke="#3A3A62"/>
+  <text x="84" y="96" fill="#F2EFFF" font-family="Geist, Arial, sans-serif" font-size="32" font-weight="700">Movie Review Sentiment</text>
+  <text x="84" y="132" fill="#B6A9D9" font-family="Geist, Arial, sans-serif" font-size="20">NLP classifier with confidence and keyword explainability</text>
+
+  <rect x="84" y="172" width="740" height="200" rx="16" fill="#24243D"/>
+  <text x="116" y="220" fill="#E8E1FF" font-family="Geist, Arial, sans-serif" font-size="18">&quot;The plot was slow, but performances were brilliant and emotional.&quot;</text>
+  <rect x="116" y="254" width="156" height="36" rx="18" fill="#4C1D95"/>
+  <text x="150" y="278" fill="#F2EFFF" font-family="Geist, Arial, sans-serif" font-size="16">drama</text>
+  <rect x="284" y="254" width="156" height="36" rx="18" fill="#4338CA"/>
+  <text x="312" y="278" fill="#F2EFFF" font-family="Geist, Arial, sans-serif" font-size="16">emotional</text>
+  <rect x="452" y="254" width="156" height="36" rx="18" fill="#0E7490"/>
+  <text x="492" y="278" fill="#F2EFFF" font-family="Geist, Arial, sans-serif" font-size="16">acting</text>
+
+  <rect x="848" y="172" width="342" height="200" rx="16" fill="#24243D"/>
+  <text x="882" y="212" fill="#B6A9D9" font-family="Geist, Arial, sans-serif" font-size="16">Prediction</text>
+  <text x="882" y="258" fill="#4ADE80" font-family="Geist, Arial, sans-serif" font-size="42" font-weight="700">Positive</text>
+  <text x="882" y="302" fill="#E8E1FF" font-family="Geist, Arial, sans-serif" font-size="24">Confidence: 0.87</text>
+
+  <rect x="84" y="404" width="1106" height="234" rx="16" fill="#24243D"/>
+  <text x="118" y="446" fill="#B6A9D9" font-family="Geist, Arial, sans-serif" font-size="16">Model comparison</text>
+  <rect x="130" y="474" width="175" height="132" rx="10" fill="#312E81"/>
+  <rect x="330" y="474" width="175" height="132" rx="10" fill="#0F766E"/>
+  <rect x="530" y="474" width="175" height="132" rx="10" fill="#7C3AED"/>
+  <rect x="730" y="474" width="175" height="132" rx="10" fill="#2563EB"/>
+  <rect x="930" y="474" width="220" height="132" rx="10" fill="#374151"/>
+</svg>

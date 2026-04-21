@@ -10,47 +10,68 @@ export let smoother: ScrollSmoother;
 
 const Navbar = () => {
   useEffect(() => {
-    smoother = ScrollSmoother.create({
-      wrapper: "#smooth-wrapper",
-      content: "#smooth-content",
-      smooth: 1.7,
-      speed: 1.7,
-      effects: true,
-      autoResize: true,
-      ignoreMobileResize: true,
-    });
+    const isDesktop = window.innerWidth > 1024;
 
-    smoother.scrollTop(0);
-    smoother.paused(true);
+    if (isDesktop) {
+      smoother = ScrollSmoother.create({
+        wrapper: "#smooth-wrapper",
+        content: "#smooth-content",
+        smooth: 2.2,
+        speed: 1.05,
+        effects: true,
+        autoResize: true,
+        ignoreMobileResize: true,
+        normalizeScroll: true,
+      });
 
-    let links = document.querySelectorAll(".header ul a");
-    links.forEach((elem) => {
-      let element = elem as HTMLAnchorElement;
-      element.addEventListener("click", (e) => {
-        if (window.innerWidth > 1024) {
-          e.preventDefault();
-          let elem = e.currentTarget as HTMLAnchorElement;
-          let section = elem.getAttribute("data-href");
+      smoother.scrollTop(0);
+      smoother.paused(false);
+    }
+
+    const links = document.querySelectorAll(".header ul a");
+    const onHeaderLinkClick = (e: Event) => {
+      if (window.innerWidth > 1024 && smoother) {
+        e.preventDefault();
+        const elem = e.currentTarget as HTMLAnchorElement;
+        const section = elem.getAttribute("data-href");
+        if (section) {
           smoother.scrollTo(section, true, "top top");
         }
-      });
+      }
+    };
+
+    links.forEach((elem) => {
+      elem.addEventListener("click", onHeaderLinkClick);
     });
-    window.addEventListener("resize", () => {
+
+    const onResize = () => {
       ScrollSmoother.refresh(true);
-    });
+      ScrollTrigger.refresh();
+    };
+    window.addEventListener("resize", onResize);
+
+    return () => {
+      links.forEach((elem) => {
+        elem.removeEventListener("click", onHeaderLinkClick);
+      });
+      window.removeEventListener("resize", onResize);
+      if (smoother) {
+        smoother.kill();
+      }
+    };
   }, []);
   return (
     <>
       <div className="header">
         <a href="/#" className="navbar-title" data-cursor="disable">
-          Logo
+          <span className="navbar-logo-mark">HS</span>
         </a>
         <a
-          href="mailto:example@mail.com"
+          href="mailto:hardik0556@gmail.com"
           className="navbar-connect"
           data-cursor="disable"
         >
-          example@mail.com
+          hardik0556@gmail.com
         </a>
         <ul>
           <li>

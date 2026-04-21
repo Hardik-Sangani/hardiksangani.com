@@ -1,16 +1,45 @@
 import * as THREE from "three";
 import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+gsap.registerPlugin(ScrollTrigger);
+
+let intensityInterval: ReturnType<typeof setInterval> | null = null;
+let screenLightTimeline: gsap.core.Timeline | null = null;
+
+const killTriggerById = (id: string) => {
+  const trigger = ScrollTrigger.getById(id);
+  if (trigger) {
+    trigger.kill();
+  }
+};
 
 export function setCharTimeline(
   character: THREE.Object3D<THREE.Object3DEventMap> | null,
   camera: THREE.PerspectiveCamera
 ) {
+  killTriggerById("char-landing");
+  killTriggerById("char-about");
+  killTriggerById("char-what");
+  killTriggerById("char-mobile-what");
+
+  if (intensityInterval) {
+    clearInterval(intensityInterval);
+    intensityInterval = null;
+  }
+  if (screenLightTimeline) {
+    screenLightTimeline.kill();
+    screenLightTimeline = null;
+  }
+
   let intensity: number = 0;
-  setInterval(() => {
+  intensityInterval = setInterval(() => {
     intensity = Math.random();
   }, 200);
+
   const tl1 = gsap.timeline({
     scrollTrigger: {
+      id: "char-landing",
       trigger: ".landing-section",
       start: "top top",
       end: "bottom top",
@@ -20,6 +49,7 @@ export function setCharTimeline(
   });
   const tl2 = gsap.timeline({
     scrollTrigger: {
+      id: "char-about",
       trigger: ".about-section",
       start: "center 55%",
       end: "bottom top",
@@ -29,6 +59,7 @@ export function setCharTimeline(
   });
   const tl3 = gsap.timeline({
     scrollTrigger: {
+      id: "char-what",
       trigger: ".whatIDO",
       start: "top top",
       end: "bottom top",
@@ -52,7 +83,9 @@ export function setCharTimeline(
       object.material.transparent = true;
       object.material.opacity = 0;
       object.material.emissive.set("#C8BFFF");
-      gsap.timeline({ repeat: -1, repeatRefresh: true }).to(object.material, {
+      screenLightTimeline = gsap
+        .timeline({ repeat: -1, repeatRefresh: true })
+        .to(object.material, {
         emissiveIntensity: () => intensity * 8,
         duration: () => Math.random() * 0.6,
         delay: () => Math.random() * 0.1,
@@ -64,9 +97,9 @@ export function setCharTimeline(
   if (window.innerWidth > 1024) {
     if (character) {
       tl1
-        .fromTo(character.rotation, { y: 0 }, { y: 0.7, duration: 1 }, 0)
+        .fromTo(character.rotation, { y: 0 }, { y: -0.7, duration: 1 }, 0)
         .to(camera.position, { z: 22 }, 0)
-        .fromTo(".character-model", { x: 0 }, { x: "-25%", duration: 1 }, 0)
+        .fromTo(".character-model", { x: 0 }, { x: "15%", duration: 1 }, 0)
         .to(".landing-container", { opacity: 0, duration: 0.4 }, 0)
         .to(".landing-container", { y: "40%", duration: 0.8 }, 0)
         .fromTo(".about-me", { y: "-50%" }, { y: "0%" }, 0);
@@ -82,11 +115,11 @@ export function setCharTimeline(
         .fromTo(
           ".character-model",
           { pointerEvents: "inherit" },
-          { pointerEvents: "none", x: "-12%", delay: 2, duration: 5 },
+          { pointerEvents: "none", x: "12%", delay: 2, duration: 5 },
           0
         )
-        .to(character.rotation, { y: 0.92, x: 0.12, delay: 3, duration: 3 }, 0)
-        .to(neckBone!.rotation, { x: 0.6, delay: 2, duration: 3 }, 0)
+        .to(character.rotation, { y: -0.85, x: 0.15, delay: 3, duration: 3 }, 0)
+        .to(neckBone!.rotation, { x: 0.45, delay: 2, duration: 3 }, 0)
         .to(monitor.material, { opacity: 1, duration: 0.8, delay: 3.2 }, 0)
         .to(screenLight.material, { opacity: 1, duration: 0.8, delay: 4.5 }, 0)
         .fromTo(
@@ -111,17 +144,18 @@ export function setCharTimeline(
       tl3
         .fromTo(
           ".character-model",
-          { y: "0%" },
-          { y: "-100%", duration: 4, ease: "none", delay: 1 },
+          { y: "0%", x: "12%" },
+          { y: "-100%", x: "32%", duration: 4, ease: "none", delay: 1 },
           0
         )
         .fromTo(".whatIDO", { y: 0 }, { y: "15%", duration: 2 }, 0)
-        .to(character.rotation, { x: -0.04, duration: 2, delay: 1 }, 0);
+        .to(character.rotation, { x: -0.1, y: 0.2, duration: 2, delay: 1 }, 0);
     }
   } else {
     if (character) {
       const tM2 = gsap.timeline({
         scrollTrigger: {
+          id: "char-mobile-what",
           trigger: ".what-box-in",
           start: "top 70%",
           end: "bottom top",
@@ -133,8 +167,11 @@ export function setCharTimeline(
 }
 
 export function setAllTimeline() {
+  killTriggerById("career");
+
   const careerTimeline = gsap.timeline({
     scrollTrigger: {
+      id: "career",
       trigger: ".career-section",
       start: "top 30%",
       end: "100% center",

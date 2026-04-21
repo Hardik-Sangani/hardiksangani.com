@@ -6,6 +6,49 @@ import { useGSAP } from "@gsap/react";
 
 gsap.registerPlugin(useGSAP);
 
+const projects = [
+  {
+    title: "Student Performance Analyzer",
+    category: "EDA + Dashboard",
+    stack:
+      "Python, Pandas, Seaborn, Streamlit, CSV profiling, trend insights",
+    image: "/images/demo-student-performance.svg",
+    alt: "Student performance dashboard preview",
+  },
+  {
+    title: "Movie Review Sentiment",
+    category: "NLP Basics",
+    stack:
+      "Python, Scikit-learn, TF-IDF, Logistic Regression, model comparison",
+    image: "/images/demo-sentiment-nlp.svg",
+    alt: "Sentiment classification app preview",
+  },
+  {
+    title: "Sales Forecast Lite",
+    category: "Time Series",
+    stack:
+      "Python, Prophet, Matplotlib, feature engineering, weekly forecast",
+    image: "/images/demo-sales-forecast.svg",
+    alt: "Sales forecasting chart preview",
+  },
+  {
+    title: "Customer Churn Predictor",
+    category: "Classification",
+    stack:
+      "Python, XGBoost, Scikit-learn, SHAP basics, FastAPI scoring endpoint",
+    image: "/images/demo-churn-predictor.svg",
+    alt: "Churn prediction analytics preview",
+  },
+  {
+    title: "Campus Placement Insights",
+    category: "BI + SQL",
+    stack:
+      "SQL, Power BI, Excel, KPI design, interactive filtering, cohort trends",
+    image: "/images/demo-placement-bi.svg",
+    alt: "Placement insights BI dashboard preview",
+  },
+];
+
 const Work = () => {
   useGSAP(() => {
   let translateX: number = 0;
@@ -53,21 +96,21 @@ const Work = () => {
           My <span>Work</span>
         </h2>
         <div className="work-flex">
-          {[...Array(6)].map((_value, index) => (
-            <div className="work-box" key={index}>
+          {projects.map((project, index) => (
+            <div className="work-box" key={project.title}>
               <div className="work-info">
                 <div className="work-title">
-                  <h3>0{index + 1}</h3>
+                  <h3>{String(index + 1).padStart(2, "0")}</h3>
 
                   <div>
-                    <h4>Project Name</h4>
-                    <p>Category</p>
+                    <h4>{project.title}</h4>
+                    <p>{project.category}</p>
                   </div>
                 </div>
                 <h4>Tools and features</h4>
-                <p>Javascript, TypeScript, React, Threejs</p>
+                <p>{project.stack}</p>
               </div>
-              <WorkImage image="/images/placeholder.webp" alt="" />
+              <WorkImage image={project.image} alt={project.alt} />
             </div>
           ))}
         </div>

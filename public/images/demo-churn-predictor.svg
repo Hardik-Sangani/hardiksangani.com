@@ -1,0 +1,30 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" fill="#111111"/>
+  <rect x="40" y="36" width="1200" height="648" rx="22" fill="#1C1C1C" stroke="#3E3E3E"/>
+  <text x="84" y="96" fill="#FAFAFA" font-family="Geist, Arial, sans-serif" font-size="32" font-weight="700">Customer Churn Predictor</text>
+  <text x="84" y="132" fill="#B6B6B6" font-family="Geist, Arial, sans-serif" font-size="20">Retention risk model with explainable factors and action hints</text>
+
+  <rect x="84" y="170" width="520" height="468" rx="16" fill="#262626"/>
+  <text x="118" y="214" fill="#9CA3AF" font-family="Geist, Arial, sans-serif" font-size="16">Customer profile</text>
+  <rect x="118" y="236" width="452" height="52" rx="10" fill="#333333"/>
+  <rect x="118" y="300" width="452" height="52" rx="10" fill="#333333"/>
+  <rect x="118" y="364" width="452" height="52" rx="10" fill="#333333"/>
+  <rect x="118" y="428" width="452" height="52" rx="10" fill="#333333"/>
+  <rect x="118" y="492" width="452" height="52" rx="10" fill="#333333"/>
+  <rect x="118" y="566" width="210" height="48" rx="24" fill="#EF4444"/>
+  <text x="178" y="596" fill="#FFFFFF" font-family="Geist, Arial, sans-serif" font-size="18" font-weight="700">Score Risk</text>
+
+  <rect x="628" y="170" width="562" height="220" rx="16" fill="#262626"/>
+  <text x="662" y="212" fill="#9CA3AF" font-family="Geist, Arial, sans-serif" font-size="16">Churn probability</text>
+  <text x="662" y="292" fill="#F87171" font-family="Geist, Arial, sans-serif" font-size="64" font-weight="700">71%</text>
+  <text x="662" y="336" fill="#FAFAFA" font-family="Geist, Arial, sans-serif" font-size="22">High Risk Segment</text>
+
+  <rect x="628" y="418" width="562" height="220" rx="16" fill="#262626"/>
+  <text x="662" y="460" fill="#9CA3AF" font-family="Geist, Arial, sans-serif" font-size="16">Top churn drivers</text>
+  <rect x="662" y="484" width="450" height="22" rx="11" fill="#3F3F46"/>
+  <rect x="662" y="484" width="338" height="22" rx="11" fill="#F97316"/>
+  <rect x="662" y="524" width="450" height="22" rx="11" fill="#3F3F46"/>
+  <rect x="662" y="524" width="290" height="22" rx="11" fill="#FB7185"/>
+  <rect x="662" y="564" width="450" height="22" rx="11" fill="#3F3F46"/>
+  <rect x="662" y="564" width="248" height="22" rx="11" fill="#60A5FA"/>
+</svg>

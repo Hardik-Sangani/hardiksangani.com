@@ -297,44 +297,45 @@ h2.landing-info-h2 {
     bottom: 0;
     z-index: 11;
     position: fixed;
+    left: 70%;
   }
   .character-model::after,
   .character-model::before {
     display: none;
   }
   .landing-intro {
-    top: 50%;
-    left: auto;
-    right: 66%;
+    top: 40%;
+    left: 10%;
+    right: auto;
     transform: translate(0%, -50%);
   }
 
   .landing-info {
     bottom: auto;
-    top: 51%;
+    top: 60%;
     z-index: inherit;
     text-align: left;
     transform: translate(0%, -50%);
     right: auto;
-    left: 66%;
+    left: 10%;
   }
 }
 @media screen and (min-width: 1200px) {
   .landing-intro {
-    top: 50%;
-    left: auto;
-    right: 70%;
+    top: 40%;
+    left: 15%;
+    right: auto;
     transform: translate(0%, -50%);
   }
 
   .landing-info {
     bottom: auto;
-    top: 51%;
+    top: 60%;
     z-index: inherit;
     text-align: left;
     transform: translate(0%, -50%);
     right: auto;
-    left: 70%;
+    left: 15%;
   }
 }
 @media screen and (min-width: 1600px) {

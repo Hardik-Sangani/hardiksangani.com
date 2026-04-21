@@ -1,0 +1,39 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" fill="#081A14"/>
+  <rect x="40" y="36" width="1200" height="648" rx="22" fill="#122B22" stroke="#2C5A49"/>
+  <text x="84" y="96" fill="#E8FFF6" font-family="Geist, Arial, sans-serif" font-size="32" font-weight="700">Campus Placement Insights</text>
+  <text x="84" y="132" fill="#9FD3BF" font-family="Geist, Arial, sans-serif" font-size="20">Department-wise hiring, package trend, and placement KPIs</text>
+
+  <rect x="84" y="172" width="260" height="138" rx="14" fill="#1B3A2E"/>
+  <text x="112" y="212" fill="#9FD3BF" font-family="Geist, Arial, sans-serif" font-size="15">Placement Rate</text>
+  <text x="112" y="270" fill="#E8FFF6" font-family="Geist, Arial, sans-serif" font-size="46" font-weight="700">86%</text>
+
+  <rect x="362" y="172" width="260" height="138" rx="14" fill="#1B3A2E"/>
+  <text x="390" y="212" fill="#9FD3BF" font-family="Geist, Arial, sans-serif" font-size="15">Avg Package</text>
+  <text x="390" y="270" fill="#E8FFF6" font-family="Geist, Arial, sans-serif" font-size="46" font-weight="700">₹6.2L</text>
+
+  <rect x="640" y="172" width="260" height="138" rx="14" fill="#1B3A2E"/>
+  <text x="668" y="212" fill="#9FD3BF" font-family="Geist, Arial, sans-serif" font-size="15">Offers</text>
+  <text x="668" y="270" fill="#E8FFF6" font-family="Geist, Arial, sans-serif" font-size="46" font-weight="700">412</text>
+
+  <rect x="918" y="172" width="272" height="138" rx="14" fill="#1B3A2E"/>
+  <text x="946" y="212" fill="#9FD3BF" font-family="Geist, Arial, sans-serif" font-size="15">Top Recruiters</text>
+  <text x="946" y="270" fill="#E8FFF6" font-family="Geist, Arial, sans-serif" font-size="30" font-weight="700">27</text>
+
+  <rect x="84" y="334" width="756" height="304" rx="16" fill="#1B3A2E"/>
+  <text x="118" y="378" fill="#9FD3BF" font-family="Geist, Arial, sans-serif" font-size="16">Department-wise placement</text>
+  <rect x="120" y="414" width="640" height="30" rx="15" fill="#244838"/>
+  <rect x="120" y="414" width="518" height="30" rx="15" fill="#34D399"/>
+  <rect x="120" y="462" width="640" height="30" rx="15" fill="#244838"/>
+  <rect x="120" y="462" width="472" height="30" rx="15" fill="#10B981"/>
+  <rect x="120" y="510" width="640" height="30" rx="15" fill="#244838"/>
+  <rect x="120" y="510" width="420" height="30" rx="15" fill="#22C55E"/>
+  <rect x="120" y="558" width="640" height="30" rx="15" fill="#244838"/>
+  <rect x="120" y="558" width="560" height="30" rx="15" fill="#6EE7B7"/>
+
+  <rect x="862" y="334" width="328" height="304" rx="16" fill="#1B3A2E"/>
+  <text x="896" y="378" fill="#9FD3BF" font-family="Geist, Arial, sans-serif" font-size="16">Package bands</text>
+  <circle cx="1026" cy="508" r="92" stroke="#2D5E4B" stroke-width="26"/>
+  <path d="M1026 416 A92 92 0 0 1 1114 540" stroke="#34D399" stroke-width="26" stroke-linecap="round"/>
+  <path d="M1114 540 A92 92 0 0 1 970 586" stroke="#10B981" stroke-width="26" stroke-linecap="round"/>
+</svg>

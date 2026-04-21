@@ -1,0 +1,25 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" fill="#071826"/>
+  <rect x="40" y="36" width="1200" height="648" rx="22" fill="#10263B" stroke="#295170"/>
+  <text x="84" y="96" fill="#E5F5FF" font-family="Geist, Arial, sans-serif" font-size="32" font-weight="700">Sales Forecast Lite</text>
+  <text x="84" y="132" fill="#8CB8D4" font-family="Geist, Arial, sans-serif" font-size="20">Weekly prediction, confidence band, and seasonality indicators</text>
+
+  <rect x="84" y="170" width="1106" height="360" rx="16" fill="#163149"/>
+  <path d="M128 468 C250 390, 340 420, 450 370 C550 325, 670 330, 760 280 C860 230, 980 235, 1138 200" stroke="#FBBF24" stroke-width="7" stroke-linecap="round"/>
+  <path d="M128 510 C260 460, 350 490, 460 445 C560 400, 680 400, 790 355 C900 305, 1000 320, 1138 285" stroke="#60A5FA" stroke-width="5" stroke-linecap="round" stroke-dasharray="14 10"/>
+  <rect x="128" y="548" width="1010" height="8" rx="4" fill="#2E4A63"/>
+  <text x="128" y="592" fill="#8CB8D4" font-family="Geist, Arial, sans-serif" font-size="15">Actual</text>
+  <text x="260" y="592" fill="#8CB8D4" font-family="Geist, Arial, sans-serif" font-size="15">Forecast</text>
+
+  <rect x="84" y="552" width="348" height="86" rx="14" fill="#1B3952"/>
+  <text x="116" y="584" fill="#8CB8D4" font-family="Geist, Arial, sans-serif" font-size="16">Next Week Forecast</text>
+  <text x="116" y="618" fill="#E5F5FF" font-family="Geist, Arial, sans-serif" font-size="26" font-weight="700">₹2.47L</text>
+
+  <rect x="452" y="552" width="348" height="86" rx="14" fill="#1B3952"/>
+  <text x="484" y="584" fill="#8CB8D4" font-family="Geist, Arial, sans-serif" font-size="16">Confidence</text>
+  <text x="484" y="618" fill="#E5F5FF" font-family="Geist, Arial, sans-serif" font-size="26" font-weight="700">74%</text>
+
+  <rect x="820" y="552" width="370" height="86" rx="14" fill="#1B3952"/>
+  <text x="852" y="584" fill="#8CB8D4" font-family="Geist, Arial, sans-serif" font-size="16">Trend</text>
+  <text x="852" y="618" fill="#34D399" font-family="Geist, Arial, sans-serif" font-size="26" font-weight="700">+12.4%</text>
+</svg>
