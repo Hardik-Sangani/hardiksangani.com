@@ -2,17 +2,16 @@ import { useEffect } from "react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import HoverLinks from "./HoverLinks";
 import { gsap } from "gsap";
-import { ScrollSmoother } from "gsap-trial/ScrollSmoother";
+import { ScrollSmoother } from "gsap/ScrollSmoother";
 import "./styles/Navbar.css";
 
 gsap.registerPlugin(ScrollSmoother, ScrollTrigger);
-export let smoother: ScrollSmoother;
+export let smoother: ScrollSmoother | null = null;
 
 const Navbar = () => {
   useEffect(() => {
-    const isDesktop = window.innerWidth > 1024;
-
-    if (isDesktop) {
+    const createSmoother = () => {
+      if (smoother) return;
       smoother = ScrollSmoother.create({
         wrapper: "#smooth-wrapper",
         content: "#smooth-content",
@@ -26,6 +25,17 @@ const Navbar = () => {
 
       smoother.scrollTop(0);
       smoother.paused(false);
+    };
+
+    const destroySmoother = () => {
+      if (!smoother) return;
+      smoother.kill();
+      smoother = null;
+    };
+
+    let wasDesktop = window.innerWidth > 1024;
+    if (wasDesktop) {
+      createSmoother();
     }
 
     const links = document.querySelectorAll(".header ul a");
@@ -45,7 +55,18 @@ const Navbar = () => {
     });
 
     const onResize = () => {
-      ScrollSmoother.refresh(true);
+      const isDesktop = window.innerWidth > 1024;
+      if (isDesktop !== wasDesktop) {
+        wasDesktop = isDesktop;
+        if (isDesktop) {
+          createSmoother();
+        } else {
+          destroySmoother();
+        }
+      }
+      if (smoother) {
+        ScrollSmoother.refresh(true);
+      }
       ScrollTrigger.refresh();
     };
     window.addEventListener("resize", onResize);
@@ -55,9 +76,7 @@ const Navbar = () => {
         elem.removeEventListener("click", onHeaderLinkClick);
       });
       window.removeEventListener("resize", onResize);
-      if (smoother) {
-        smoother.kill();
-      }
+      destroySmoother();
     };
   }, []);
   return (
